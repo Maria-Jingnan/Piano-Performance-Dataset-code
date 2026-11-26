@@ -1,0 +1,11 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes: []
+  m_configObjects:
+    Varjo.XR.Settings: {fileID: 11400000, guid: 7e0b84b53e275b4458067c740898e025, type: 2}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: c8bd511dca38c2946872608725c33985, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: eea1d334b24f8634b84e88d72feb0959, type: 2}
