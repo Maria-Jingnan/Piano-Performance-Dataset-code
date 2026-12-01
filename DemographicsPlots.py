@@ -1,8 +1,9 @@
-import matplotlib.pyplot as plt
-import seaborn as sns
-import ptitprince as pt
 import matplotlib as mpl
+import matplotlib.pyplot as plt
 import pandas as pd
+import ptitprince as pt
+import seaborn as sns
+import Path
 
 # Years of experience = starting age - current age
 # Practice hours = avg hours/ week * 52 weeks/ year * total years
@@ -22,8 +23,8 @@ mpl.rcParams.update({
 sns.set_theme(style="whitegrid", context="talk")
 
 # File path: put the path that stores participants.tsv, Musical_experience.tsv
-participants_path = ""
-musical_experience_path = ""
+participants_path = Path("")
+musical_experience_path = Path("")
 
 # Read files and merge on participant_id
 participants_df = pd.read_csv(participants_path, sep="\t")
